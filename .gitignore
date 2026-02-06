@@ -1,0 +1,12 @@
+# Terraform
+**/.terraform/
+**/terraform.tfstate
+**/terraform.tfstate.*
+crash.log
+crash.*.log
+
+# Variables files with secrets
+**/terraform.tfvars
+
+# OS
+.DS_Store
